@@ -33,7 +33,8 @@ namespace C_Sharp_21 // простори імен групують класи
             //new Intro.Exceptions().Run();
             //new Types.Pract2().Start();
             //Homework
-            new HW.HW_28_11().Run();
+            //new HW.HW_28_11().Run();
+            new HW.HW_29_11().Run();
         }
     }
 }
