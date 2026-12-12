@@ -38,7 +38,8 @@ namespace C_Sharp_21 // простори імен групують класи
             //new Types.Structures().Run();
             //new Types.Enums().Run();
             //new Types.Pract3().Run();
-            new HW.HW_05_12().Run();
+            //new HW.HW_05_12().Run();
+            new HW.HW_06_12().Run();
         }
     }
 }
