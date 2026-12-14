@@ -40,7 +40,10 @@ namespace C_Sharp_21 // простори імен групують класи
             //new Types.Pract3().Run();
             //new HW.HW_05_12().Run();
             //new HW.HW_06_12().Run();
-            new Oop.Inheritance().Run();
+            //new Oop.Inheritance().Run();
+            //new Oop.Interfaces().Run();
+            //new Oop.Pract7().Run();
+            new HW.HW_12_12().Run();
         }
     }
 }
