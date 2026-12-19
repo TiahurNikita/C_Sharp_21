@@ -17,6 +17,8 @@ namespace C_Sharp_21.Generics
             Console.WriteLine(MaxG<string>("2", "12"));
             Console.WriteLine(Max3<string>("2", "12", "a"));
             Console.WriteLine(Max<int>(1, 5, 6, 8, 1 , 3));
+            Console.WriteLine(Min<int>(1, 5, 6, 8, -1 , 3));
+            Console.WriteLine(Min<string>("2", "12", "a"));
         }
         
         public T Max3<T>(T x, T y, T z) where T : IComparable<T> {
@@ -48,6 +50,18 @@ namespace C_Sharp_21.Generics
                 if(x.CompareTo(max) > 0) max = x;
             }
             return max;
+        }
+
+        public T Min<T>(params T[] args) where T : IComparable<T>
+        {
+            if (args.Length == 0)
+                throw new ArgumentException("1 or more arguments requiered to use this function");
+            T min = args[0];
+            foreach (T x in args)
+            {
+                if (min.CompareTo(x) > 0) min = x;
+            }
+            return min;
         }
     }
 }
