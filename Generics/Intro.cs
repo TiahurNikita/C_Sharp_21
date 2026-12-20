@@ -19,6 +19,16 @@ namespace C_Sharp_21.Generics
             Console.WriteLine(Max<int>(1, 5, 6, 8, 1 , 3));
             Console.WriteLine(Min<int>(1, 5, 6, 8, -1 , 3));
             Console.WriteLine(Min<string>("2", "12", "a"));
+
+            Console.WriteLine(Sum<int>(1, 2, 3, 4, 5));
+            Console.WriteLine(Sum<string>("1", "2", "3", "4", "5"));
+            Console.WriteLine("--------------------------");
+            Stack<int> stack = new();
+            stack.Push(10);
+            stack.Push(20);
+            stack.Push(30);
+            try { while (true) Console.WriteLine(stack.Pop()); }
+            catch { Console.WriteLine("--- END ---"); }
         }
         
         public T Max3<T>(T x, T y, T z) where T : IComparable<T> {
@@ -62,6 +72,16 @@ namespace C_Sharp_21.Generics
                 if (min.CompareTo(x) > 0) min = x;
             }
             return min;
+        }
+
+        public T Sum<T>(params T[] args)
+        {
+            dynamic s = (dynamic)args[0]!;
+            foreach (T x in args.Skip(1))
+            {
+                s += (dynamic)x!;
+            }
+            return s;
         }
     }
 }

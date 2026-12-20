@@ -45,7 +45,9 @@ namespace C_Sharp_21 // простори імен групують класи
             //new Oop.Pract7().Run();
             //new HW.HW_12_12().Run();
             //new HW.HW_13_12().Run();
-            new Generics.Intro().Run();
+            //new Generics.Intro().Run();
+            //new Generics.Delegates().Run();
+            new Generics.PractDelegates().Run();
         }
     }
 }
